@@ -1,0 +1,16 @@
+# Build folders
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio files
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+
+# Test results
+TestResults/
+
+# Operating System files
+.DS_Store
+Thumbs.db
